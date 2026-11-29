@@ -9,10 +9,10 @@ module.exports = function (req,res)  {
             console.log("mande")
             return res.sendFile(ImageLink)
         } catch (error) {
-            return res.status(400).json({message: "Image not found"})
+            return res.status(400).json({status : "ko", message: "Image not found"})
         }
     } else {
         
-        return res.status(400).json({message: "Something went wrong, try later !"})
+        return res.status(400).json({status : "ko", message: "Something went wrong, try later !"})
     }
 }

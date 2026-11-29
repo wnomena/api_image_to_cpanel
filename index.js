@@ -15,7 +15,7 @@ app.use(function (req,res,next) {
 })
 app.post("/file", upload,function (req,res) {
     if (!Array.isArray(req.files) || req.files.length === 0) {
-        return res.status(400).json({ message: "No image was uploaded" })
+        return res.status(400).json({ status : "ko", message: "No image was uploaded" })
     }
 
     return res.json({
