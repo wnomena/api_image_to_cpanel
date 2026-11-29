@@ -19,6 +19,7 @@ app.post("/file", upload,function (req,res) {
     }
 
     return res.json({
+        status: "ok",
         message: "Image added successfully",
         filenames: req.files.map(file => file.filename)
     })
