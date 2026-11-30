@@ -7,7 +7,10 @@ const UnlinkImage  = require("./Image/deleteImage")
 const multer = require("multer")
 const port = process.env.PORT || 8080
 const app = express()
-app.use(cors())
+app.use(cors({
+    origin : "http://localhost:8443",
+    credentials : true
+}))
 app.use(function (req,res,next) {
     console.log(req.url)
     console.log(req.method)
